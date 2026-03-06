@@ -1,0 +1,18 @@
+# Python
+ai/__pycache__/
+ai/*.pyc
+ai/.env
+ai/token.json
+ai/credentials.json
+ai/chatbot.db
+
+# Node
+server/node_modules/
+client/node_modules/
+
+# React build
+client/build/
+
+# Environment files
+.env
+*.env
